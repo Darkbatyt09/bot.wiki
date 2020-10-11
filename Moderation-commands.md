@@ -22,5 +22,9 @@ this bot can also unmute muted members! just type `da- unmute` @mention to unmut
 * _**warn**_:-
 you can also warn a member by typing `da- warn` @mention user to warn!
 
+* _**anti invite**_:- 
+if anyone (either member or owner) post link of discord invite! they will warned and also the message is deleted! :D
+
+
 * _**suggestions**_:- 
 if u have any suggestion than u can tell us in our discord! [**join now by clicking here**](https://discord.gg/5tdZxcX)
