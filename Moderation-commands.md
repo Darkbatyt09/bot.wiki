@@ -13,3 +13,14 @@ to ban any person just type      `da- ban` and @mention user to instant ban the 
 * _**unban**_:- 
 this bot can also unban a banned member. just type `da- unban` and userid to instant unban!
 
+* _**mute**_:- 
+to mute a member type `da- mute` @mention to instant mute the user! note:- **muted role must be setuped**
+
+* _**unmute**_:- 
+this bot can also unmute muted members! just type `da- unmute` @mention to unmute!
+
+* _**warn**_:-
+you can also warn a member by typing `da- warn` @mention user to warn!
+
+* _**suggestions**_:- 
+if u have any suggestion than u can tell us in our discord! [**join now by clicking here**](https://discord.gg/5tdZxcX)
