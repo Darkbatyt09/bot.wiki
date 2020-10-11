@@ -1,0 +1,2 @@
+### strike 💥
+type `da- strike` to give a strike to a user. rememer: **do not give strike as a fun because counting of strikes is also known as `ban`. strike will ban a member so be carefull. 1 strike = ban.
